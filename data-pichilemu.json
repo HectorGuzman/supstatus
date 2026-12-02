@@ -2,159 +2,159 @@
   "hoy": [
     {
       "hora": "06:00",
-      "viento": "8.3 km/h",
-      "oleaje": "1.74 m",
+      "viento": "6.2 km/h",
+      "oleaje": "2.24 m",
       "direccionOleaje": "Suroeste",
-      "temperatura": "15.5°C",
-      "direccionViento": "Norte",
-      "direccionVientoGrados": 355,
+      "temperatura": "12.2°C",
+      "direccionViento": "Sureste",
+      "direccionVientoGrados": 128,
       "nivel": "Avanzado",
-      "condiciones": "Las condiciones son desafiantes, se recomienda tener experiencia en oleaje alto."
+      "condiciones": "Las condiciones son desafiantes, se recomienda tener experiencia para manejar el oleaje fuerte."
     },
     {
       "hora": "09:00",
-      "viento": "8.1 km/h",
-      "oleaje": "1.7 m",
+      "viento": "4.1 km/h",
+      "oleaje": "2.24 m",
       "direccionOleaje": "Suroeste",
-      "temperatura": "18.3°C",
-      "direccionViento": "Noreste",
-      "direccionVientoGrados": 24,
+      "temperatura": "17.5°C",
+      "direccionViento": "Suroeste",
+      "direccionVientoGrados": 218,
       "nivel": "Avanzado",
-      "condiciones": "El oleaje es considerable, ideal para remadores con habilidades avanzadas."
+      "condiciones": "El oleaje es alto, solo para remadores con buena técnica y experiencia."
     },
     {
       "hora": "12:00",
-      "viento": "14.7 km/h",
-      "oleaje": "1.76 m",
+      "viento": "10.8 km/h",
+      "oleaje": "2.2 m",
       "direccionOleaje": "Suroeste",
-      "temperatura": "19.5°C",
-      "direccionViento": "Oeste",
-      "direccionVientoGrados": 281,
-      "nivel": "Avanzado",
-      "condiciones": "Condiciones exigentes, se aconseja solo para remadores experimentados."
-    },
-    {
-      "hora": "15:00",
-      "viento": "12.8 km/h",
-      "oleaje": "1.76 m",
-      "direccionOleaje": "Suroeste",
-      "temperatura": "21.3°C",
+      "temperatura": "21.4°C",
       "direccionViento": "Oeste",
       "direccionVientoGrados": 255,
       "nivel": "Avanzado",
-      "condiciones": "El viento y el oleaje requieren un nivel alto de habilidad y control."
+      "condiciones": "Condiciones exigentes, se aconseja a los remadores experimentados."
+    },
+    {
+      "hora": "15:00",
+      "viento": "11.6 km/h",
+      "oleaje": "2.1 m",
+      "direccionOleaje": "Suroeste",
+      "temperatura": "22.3°C",
+      "direccionViento": "Oeste",
+      "direccionVientoGrados": 255,
+      "nivel": "Avanzado",
+      "condiciones": "El oleaje y viento requieren un nivel avanzado para disfrutar de la actividad."
     },
     {
       "hora": "18:00",
-      "viento": "11.7 km/h",
-      "oleaje": "1.78 m",
+      "viento": "9.2 km/h",
+      "oleaje": "2.02 m",
       "direccionOleaje": "Suroeste",
-      "temperatura": "20.3°C",
-      "direccionViento": "Suroeste",
-      "direccionVientoGrados": 232,
+      "temperatura": "21.2°C",
+      "direccionViento": "Oeste",
+      "direccionVientoGrados": 259,
       "nivel": "Avanzado",
-      "condiciones": "Las condiciones son para remadores con experiencia en situaciones desafiantes."
+      "condiciones": "Las condiciones son para remadores con experiencia, el oleaje es considerable."
     },
     {
       "hora": "21:00",
-      "viento": "12.1 km/h",
-      "oleaje": "1.8 m",
+      "viento": "5.5 km/h",
+      "oleaje": "1.88 m",
       "direccionOleaje": "Suroeste",
-      "temperatura": "16.8°C",
-      "direccionViento": "Sur",
-      "direccionVientoGrados": 190,
+      "temperatura": "18.3°C",
+      "direccionViento": "Noroeste",
+      "direccionVientoGrados": 306,
       "nivel": "Avanzado",
-      "condiciones": "Se recomienda solo para aquellos con experiencia en oleaje alto y viento."
+      "condiciones": "Se recomienda precaución, el oleaje sigue siendo alto para principiantes."
     }
   ],
   "mañana": [
     {
       "hora": "06:00",
-      "viento": "8.0 km/h",
-      "oleaje": "2.0 m",
+      "viento": "9.6 km/h",
+      "oleaje": "1.82 m",
       "direccionOleaje": "Suroeste",
-      "temperatura": "16.0°C",
-      "direccionViento": "Sureste",
-      "direccionVientoGrados": 152,
+      "temperatura": "13.0°C",
+      "direccionViento": "Noreste",
+      "direccionVientoGrados": 41,
       "nivel": "Avanzado",
-      "condiciones": "El oleaje es alto, ideal solo para remadores muy experimentados."
+      "condiciones": "Condiciones para remadores experimentados, el oleaje es significativo."
     },
     {
       "hora": "09:00",
-      "viento": "8.6 km/h",
-      "oleaje": "2.08 m",
+      "viento": "13.9 km/h",
+      "oleaje": "1.9 m",
       "direccionOleaje": "Suroeste",
-      "temperatura": "20.3°C",
-      "direccionViento": "Sur",
-      "direccionVientoGrados": 202,
+      "temperatura": "19.1°C",
+      "direccionViento": "Norte",
+      "direccionVientoGrados": 5,
       "nivel": "Avanzado",
-      "condiciones": "Condiciones desafiantes, se recomienda tener un alto nivel de habilidad."
+      "condiciones": "El viento y oleaje son adecuados solo para quienes tienen experiencia."
     },
     {
       "hora": "12:00",
-      "viento": "12.8 km/h",
-      "oleaje": "2.1 m",
+      "viento": "21.1 km/h",
+      "oleaje": "1.88 m",
       "direccionOleaje": "Suroeste",
-      "temperatura": "22.1°C",
-      "direccionViento": "Oeste",
-      "direccionVientoGrados": 260,
+      "temperatura": "22.5°C",
+      "direccionViento": "Norte",
+      "direccionVientoGrados": 342,
       "nivel": "Avanzado",
-      "condiciones": "El viento y el oleaje son para remadores con experiencia en condiciones difíciles."
+      "condiciones": "Condiciones desafiantes, se recomienda tener un buen control en el agua."
     },
     {
       "hora": "15:00",
-      "viento": "11.4 km/h",
-      "oleaje": "2.14 m",
+      "viento": "19.8 km/h",
+      "oleaje": "1.8 m",
       "direccionOleaje": "Suroeste",
-      "temperatura": "21.8°C",
-      "direccionViento": "Suroeste",
-      "direccionVientoGrados": 247,
+      "temperatura": "22.7°C",
+      "direccionViento": "Noroeste",
+      "direccionVientoGrados": 329,
       "nivel": "Avanzado",
-      "condiciones": "Requiere un alto nivel de habilidad, no recomendado para principiantes."
+      "condiciones": "El oleaje y viento son para remadores con experiencia, se debe tener cuidado."
     },
     {
       "hora": "18:00",
-      "viento": "11.1 km/h",
-      "oleaje": "2.26 m",
+      "viento": "15.2 km/h",
+      "oleaje": "1.7 m",
       "direccionOleaje": "Suroeste",
-      "temperatura": "20.1°C",
-      "direccionViento": "Suroeste",
-      "direccionVientoGrados": 231,
+      "temperatura": "21.0°C",
+      "direccionViento": "Noroeste",
+      "direccionVientoGrados": 326,
       "nivel": "Avanzado",
-      "condiciones": "Las condiciones son exigentes, solo para remadores con experiencia."
+      "condiciones": "Condiciones exigentes, se aconseja a los remadores con habilidades avanzadas."
     },
     {
       "hora": "21:00",
-      "viento": "8.8 km/h",
-      "oleaje": "2.38 m",
-      "direccionOleaje": "Suroeste",
-      "temperatura": "16.4°C",
-      "direccionViento": "Suroeste",
-      "direccionVientoGrados": 203,
+      "viento": "9.6 km/h",
+      "oleaje": "1.66 m",
+      "direccionOleaje": "Oeste",
+      "temperatura": "18.2°C",
+      "direccionViento": "Noroeste",
+      "direccionVientoGrados": 330,
       "nivel": "Avanzado",
-      "condiciones": "El oleaje es alto, se recomienda solo para aquellos con gran experiencia."
+      "condiciones": "El oleaje es moderado, pero se recomienda experiencia para navegar con seguridad."
     }
   ],
-  "generado": "2026-11-29 12:59:15",
+  "generado": "2026-12-02 00:55:21",
   "mareas": [
     {
-      "hora": "21:50",
-      "altura": 1.6,
+      "hora": "00:20",
+      "altura": 1.2,
       "tipo": "alta"
     },
     {
-      "hora": "04:02",
-      "altura": 0.3,
+      "hora": "06:32",
+      "altura": 0.6,
       "tipo": "baja"
     },
     {
-      "hora": "10:15",
-      "altura": 1.5,
+      "hora": "12:45",
+      "altura": 1.1,
       "tipo": "alta"
     },
     {
-      "hora": "16:27",
-      "altura": 0.2,
+      "hora": "18:57",
+      "altura": 0.5,
       "tipo": "baja"
     }
   ]
